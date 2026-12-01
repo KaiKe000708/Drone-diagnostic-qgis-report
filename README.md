@@ -141,5 +141,7 @@ Os parâmetros e como calibrá-los estão em [`docs/parametros.md`](docs/paramet
 
 ## Autor
 
-**Kaike Garcia Oliveira**, Assistente de Geoprocessamento.
-Scripts desenvolvidos com apoio de IA (Claude), revisados e testados em dados reais.
+**Kaike Garcia Oliveira**
+Assistente de Geoprocessamento.
+
+> **Sobre o desenvolvimento:** os scripts foram desenvolvidos a partir de um problema real de trabalho, com apoio de referências da internet, fóruns e ferramentas de inteligência artificial. A definição do problema, a escolha dos métodos, a calibração, os testes com dados reais e a validação dos resultados foram feitos por mim.
