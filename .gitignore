@@ -1,0 +1,56 @@
+# ===== Dados geoespaciais (nunca publicar) =====
+*.tif
+*.tiff
+*.ecw
+*.jp2
+*.img
+*.vrt
+*.gpkg
+*.gpkg-*
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.kml
+*.kmz
+*.geojson
+*.gml
+*.las
+*.laz
+*.aux.xml
+*.ovr
+*.pgw
+*.jgw
+*.tfw
+*.wld
+
+# ===== Projetos QGIS e saídas =====
+*.qgz
+*.qgs
+*.qgd
+*.qml
+*.csv
+*.xlsx
+*.pdf
+dados/
+saida/
+output/
+
+# ===== Modelos =====
+*.pt
+*.onnx
+
+# ===== Credenciais =====
+.env
+*.key
+*secret*
+
+# ===== Python / sistema =====
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
